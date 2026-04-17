@@ -1,2 +1,0 @@
-# tshephangbatshogile
-My personal repository
